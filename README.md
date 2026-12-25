@@ -25,13 +25,13 @@ jesus = logos.become_flesh()
 assert jesus is logos
 ```
 
-**怎麼跑？** 下載 [gospel.py](gospel.py)，用 Python 3.9 以上版本執行，不需安裝套件。也可以在同一個 Python 互動環境裡，依序執行本文的 Python 片段。
+**怎麼跑？** 安裝 [uv](https://docs.astral.sh/uv/getting-started/installation/) 後，依序執行以下指令。[主程式](gospel.py) 和測試只使用 Python 3.9 以上版本的標準函式庫。
 
 ```bash
 git clone https://github.com/stzengpx/mygospel.git
 cd mygospel
-python3 gospel.py
-python3 -m unittest -v
+uv run gospel.py
+uv run python -m unittest -v
 ```
 
 ## 1. 我最喜歡的一行是 `return self`
